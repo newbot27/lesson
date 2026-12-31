@@ -1,0 +1,31 @@
+
+
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 15%;
+    padding: 0;
+
+    font-size: 1.5rem;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    font-weight: 400;
+    border: 1px solid #000;
+}
+
+
+.avatar{
+    margin-right: 50px;
+}
+
+.avatar_foto{
+    width: 130px;
+    height: 150px;
+    border-radius: 70%;
+    margin-right: 20px;
+}
+
+.title{
+    padding: 0;
+    border: 1px solid #000;
+}
